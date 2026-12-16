@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+browser_profile/
+browser_profile_*/
+config.yaml
+*.db
+*.sqbpro
+databases/
+screenshots/
+report-*.csv
+agent.log
+job_hunting_agent.py

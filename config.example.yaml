@@ -1,0 +1,48 @@
+# Copy this file to config.yaml and fill in your details.
+account:
+  email: your-email@example.com
+
+# Screening questionnaire answers (for jobs with chatbot / assessment questions)
+answers:
+  dob: "01/01/1998"
+  notice_period: "Immediate"
+  current_ctc: "10"
+  expected_ctc: "15"
+  total_experience: "4"
+  preferred_location: "Bengaluru"
+  holding_offer: "No"
+  ex_employee: "NA"
+  relocate: "Yes"
+  f2f_interview: "Yes, I am ready"
+
+# Search settings
+search:
+  keywords:
+    - python developer
+    - django developer
+    - python backend developer
+  locations:            # use [] for no location filter
+    - bengaluru
+    - remote
+  experience_years: 4
+  posted_within_days: 3 # 1, 3, 7, 15, 30
+  max_pages: 5
+
+filters:
+  title_must_contain_any: [python, django, fastapi, backend, automation, software engineer, developer, sde, integration, ai, llm]
+  title_must_not_contain: [intern, trainee, fresher, lead architect, manager, .net, java developer]
+  blocked_companies: []
+  require_full_job_match: true
+
+limits:
+  max_applications_per_day: 25
+
+delays:
+  min_seconds: 15
+  max_seconds: 35
+
+browser:
+  headless: false
+  channel: chrome
+  profile_dir: browser_profile
+  cdp_url: null
